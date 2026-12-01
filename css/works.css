@@ -1,0 +1,99 @@
+/* Works directory and category pages. Shared site styles remain in portfolio.css. */
+:root { --project-surface: #eeebe5; }
+nav a[aria-current='page'] { text-decoration: underline; text-underline-offset: .5em; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3.5rem 2rem; }
+.project-card { min-width: 0; }
+.project-visual { display: grid; width: 100%; aspect-ratio: 1.5; padding: 1.5rem; place-items: center; background: var(--project-surface); overflow: hidden; }
+.project-visual img { width: 100%; height: 100%; object-fit: contain; min-height: 0; transition: transform .25s ease; }
+.project-visual:hover img { transform: scale(1.02); }
+.project-placeholder { width: 100%; height: 100%; padding: 2rem; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 1rem; border: 1px solid var(--line); background: var(--paper); color: var(--muted); }
+.project-placeholder > span:first-child { font: 500 .875rem/1.6 var(--font); letter-spacing: .08em; }
+.project-placeholder strong { color: var(--ink); font-size: clamp(1.3rem, 2.2vw, 1.8rem); font-weight: 500; }
+.project-placeholder > span:last-child { font-size: .875rem; }
+.project-copy { padding-top: 1.4rem; }
+.project-copy .project-status { font-size: .875rem; color: var(--accent); margin-bottom: .4rem; }
+.project-copy h3 { font-size: 1.5rem; font-weight: 500; line-height: 1.6; margin: 0 0 .7rem; }
+.project-copy h3 a:hover { text-decoration: underline; }
+.project-copy > p { font-size: 1rem; line-height: 1.9; color: var(--muted); margin-bottom: .8rem; }
+.project-link { display: inline-block; padding: .5rem 0; color: var(--accent); font-size: .95rem; text-decoration: underline; text-underline-offset: .35em; }
+.section-button { display: inline-block; padding: .85rem 1.7rem; margin-top: 2.5rem; border: 1px solid var(--ink); color: var(--ink); font-size: 1rem; background: transparent; }
+.section-button:hover { background: var(--ink); color: white; }
+.works-intro { padding-top: 2.5rem; padding-bottom: 3.5rem; }
+.breadcrumbs { position: static; display: flex; flex-direction: row; flex-wrap: wrap; justify-content: start; align-items: center; text-align: left; gap: .6rem; padding: 0; background: transparent; box-shadow: none; font-size: .875rem; margin-bottom: 3rem; }
+.breadcrumbs a { font: inherit; padding: .3rem 0; color: var(--accent); text-decoration: underline; text-underline-offset: .25em; }
+.breadcrumbs > span { color: var(--muted); }
+.works-intro .eyebrow { font-size: .875rem; }
+.works-intro h1 { font-size: clamp(2.2rem, 4.7vw, 4rem); line-height: 1.5; font-weight: 500; letter-spacing: -.035em; margin: .5rem 0 1.3rem; }
+.works-lead { max-width: 54rem; font-size: 1rem; color: var(--muted); line-height: 2; margin: 0; }
+.works-list { padding-bottom: 6rem; }
+.return-to-works { padding: 0 0 5rem; }
+.return-to-works .section-button { margin-top: 1rem; }
+.ec-layout { display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 4rem; padding: 2.5rem 0 4rem; border-top: 1px solid var(--line); }
+.project-summary h2 { font-size: 1rem; font-weight: 500; color: var(--accent); margin-bottom: .7rem; }
+.project-summary ul { margin: 0 0 2rem; padding-left: 1.2rem; font-size: .9rem; }
+.project-summary nav { position: static; display: flex; flex-direction: column; align-items: start; gap: .25rem; padding: 0; background: none; box-shadow: none; text-align: left; }
+.project-summary nav a { font: inherit; font-size: .9rem; padding: .5rem 0; text-decoration: underline; text-underline-offset: .3em; }
+.ec-content > section { padding-bottom: 2.5rem; margin-bottom: 2.5rem; border-bottom: 1px solid var(--line); scroll-margin-top: 6rem; }
+.ec-content .eyebrow { font-size: .875rem; }
+.ec-content h2 { margin-top: .5rem; }
+.portfolio-pages .detail-content p, .portfolio-pages .detail-content li { font-size: 1rem; }
+.ec-content figure { max-width: 45rem; }
+.campaign-links { margin-top: 1.5rem; padding-left: 1.3rem; }
+.campaign-links li { padding: .35rem 0; }
+.pending-project { padding: 2.5rem 0 3rem; border-top: 1px solid var(--line); }
+.availability-label { display: inline-block; color: var(--accent); font-size: .875rem; padding: .3rem .8rem; border: 1px solid var(--line); margin: 0 0 1.5rem; }
+.material-slot { min-height: 18rem; padding: 2rem; border: 1px dashed #a99c8e; background: var(--paper); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+.material-slot > span { color: var(--accent); font: 500 .875rem var(--font); letter-spacing: .08em; }
+.material-slot > p { font-size: 1.1rem; color: var(--muted); margin: 1rem 0 0; }
+.pending-copy { padding-top: 2.5rem; max-width: 46rem; }
+.pending-copy h2 { font-size: 1.5rem; font-weight: 500; }
+.pending-copy p, .pending-copy li { font-size: 1rem; color: var(--muted); }
+.pending-project figure { margin: 0; }
+.pending-project figure img { width: 100%; height: auto; }
+.learning-area { padding-bottom: 3rem; }
+.learning-notice { border-left: 3px solid var(--accent); padding: 1.2rem 1.5rem; background: var(--paper); font-size: 1rem; }
+.learning-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; margin-top: 2.5rem; }
+.learning-item h2 { font-size: 1.6rem; font-weight: 500; }
+.learning-item > p:last-child { font-size: 1rem; color: var(--muted); margin-top: 1.2rem; }
+.banner-overview { padding: 1.5rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.banner-overview p { font-size: 1rem; margin: .3rem 0; }
+.banner-overview strong { font-weight: 500; color: var(--accent); }
+.banner-gallery { padding-top: 2rem; padding-bottom: 3rem; }
+.banner-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+.banner-grid figure { margin: 0; min-width: 0; }
+.banner-grid .detail-zoom { padding: 1rem; background: var(--paper); }
+.banner-grid img { aspect-ratio: 1.85; object-fit: contain; }
+.banner-grid figcaption { font-size: .875rem; }
+/* Improve readability while preserving the existing visual identity. */
+.hero-lead, .hero-note, .skills-grid p, .about-body { font-size: 1rem; }
+.section-head > p, .case-link { font-size: .9rem; }
+.experience-note, .mini-career, .name-en, .skill-tools { font-size: .875rem; }
+@media (max-width: 900px) {
+  .ec-layout { grid-template-columns: 11rem minmax(0, 1fr); gap: 2rem; }
+  .project-placeholder { padding: 1.2rem; gap: .6rem; }
+}
+@media (max-width: 680px) {
+  .project-grid, .learning-grid, .banner-grid { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+  .project-visual { padding: 1rem; aspect-ratio: 1.4; }
+  .project-copy h3 { font-size: 1.35rem; }
+  .project-placeholder strong { font-size: 1.4rem; }
+  .works-intro { padding-top: 1.5rem; padding-bottom: 2.5rem; }
+  .breadcrumbs { margin-bottom: 2rem; gap: .4rem; font-size: .875rem; }
+  .breadcrumbs a { min-width: 0; text-align: left; font-size: .875rem; }
+  .works-intro h1 { font-size: 2.2rem; overflow-wrap: anywhere; }
+  .ec-layout { display: block; padding-top: 1.5rem; }
+  .project-summary { margin-bottom: 2.5rem; }
+  .project-summary nav { display: flex; }
+  .project-summary nav a { min-width: 0; text-align: left; }
+  .ec-content { margin-top: 0; }
+  .pending-project { padding-top: 1.5rem; }
+  .material-slot { min-height: 13rem; padding: 1.25rem; }
+  .learning-notice { padding: 1rem; }
+  .banner-overview p { line-height: 2; }
+  .return-to-works { padding-bottom: 3rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project-visual img { transition: none; }
+  .project-visual:hover img { transform: none; }
+}

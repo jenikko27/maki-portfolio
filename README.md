@@ -4,13 +4,17 @@ EC・Web制作の応募用ポートフォリオです。実務の担当範囲、
 
 ## 構成
 
-- `index.html`：プロフィール・代表作・制作の流れ・スキル
-- `works/renewal.html`：ECサイト改修。コーディングを中心とした担当範囲
-- `works/lp.html`：チーズケーキ特集。各商品の特徴の整理
-- `works/product.html` / `works/banner.html`：商品画像・バナー
-- `gallery.html` / `js/archive.js`：過去の制作物一覧
-- `css/portfolio.css` / `js/portfolio.js`：共有の表示・ナビゲーション・画像閲覧
-- `cheesecake/` / `wd_2024/` / `wd_2025/` / `noel_2023/`：過去の実制作ページ
+- `index.html`：TOP（制作実績・担当できること・自分について）
+- `works/index.html`：制作実績の一覧
+- `works/sweets-ec.html`：洋菓子のECサイト
+- `works/hr.html`：転職サイト（素材追加用ひな形）
+- `works/point-site.html`：ポイントサイト（素材追加用ひな形）
+- `works/banner.html`：バナーギャラリー
+- `works/beginner.html`：Figma・イラストなど、学習・自主制作
+- `works/renewal.html` / `works/lp.html` / `works/product.html`：洋菓子ECの詳細ページ（従来URLを維持）
+- `gallery.html`：従来の制作アーカイブ
+- `css/portfolio.css` / `css/works.css` / `js/portfolio.js`：共有スタイル・実績ページのスタイル・画像閲覧
+- `EDITING.md`：素材・説明文の追加方法
 
 ## 閲覧
 
