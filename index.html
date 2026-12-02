@@ -13,73 +13,79 @@
   <link rel="stylesheet" href="css/portfolio.css?v=20261202">
   <script src="js/portfolio.js?v=20261202" defer></script>
   <link rel="stylesheet" href="css/works.css?v=20261202">
+  <link rel="stylesheet" href="css/home.css?v=20261202-layout">
 </head>
-<body>
+<body class="home-page">
 <a class="skip-link" href="#main">本文へ移動</a>
-<header class="site-header" id="top">
-  <div class="header-inner">
-    <a class="brand" href="index.html" aria-label="Maki Goto ホーム">MAKI GOTO<span>.</span></a>
-    <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="メニューを開く"><span></span><span></span></button>
-    <nav id="primary-nav" aria-label="メインメニュー">
-      <a href="works/index.html">制作実績</a>
-      <a href="index.html#skills">担当できること</a>
-      <a href="index.html#about">自分について</a>
-    </nav>
+<header class="home-masthead" id="top">
+  <div class="wrap masthead-copy">
+    <p class="masthead-name">MAKI GOTO <span>PORTFOLIO</span></p>
+    <h1 id="hero-title">わかりやすく、<br><em>魅力を伝える。</em></h1>
+    <p class="masthead-lead">商品画像・LP・バナーの制作から、<br class="desktop-break">HTML/CSSによる実装、ECサイトの改修・更新まで。</p>
   </div>
 </header>
-<main id="main">
-<section class="hero" aria-labelledby="hero-title"><div class="wrap hero-layout">
-  <div class="hero-copy"><p class="eyebrow">WEB / EC DESIGNER — MAKI GOTO</p>
-    <h1 id="hero-title">わかりやすく、<br><em>魅力を伝える。</em></h1>
-    <p class="hero-lead">商品画像・LP・バナーの制作から、<br class="desktop-break">HTML/CSSによる実装、ECサイトの改修・更新まで。</p>
-    <p class="hero-note">依頼の意図を確認し、見る人・使う人の分かりやすさと、<br class="desktop-break">運用する人の使いやすさを考えて制作します。</p>
-    <a class="primary-link" href="works/index.html">制作実績を見る</a>
-    <p class="experience-note">洋菓子店ECサイトでの制作業務：2021年4月〜現在</p>
+<div class="site-header home-navigation">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Maki Goto ホーム">MAKI GOTO<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="メニューを開く"><span></span><span></span></button>
+    <nav id="primary-nav" aria-label="メインメニュー"><a href="#top">TOP</a><a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#works">WORKS</a></nav>
   </div>
-  <div class="hero-art"><div class="hero-photo"><button type="button" class="zoom-trigger hero-zoom" data-full="images_gallery/70001A_01.jpg" aria-label="制作したチーズケーキの商品画像を拡大して見る"><img src="images_gallery/70001A_01.jpg" alt="制作したチーズケーキの商品画像" width="900" height="900" fetchpriority="high"><span class="zoom-label" aria-hidden="true">＋ 画像を拡大</span></button></div><p class="hero-art-label">Design &amp; implementation</p></div>
-</div></section>
-<section class="section works-section" id="works" aria-labelledby="works-title">
-  <div class="wrap">
-    <div class="section-head"><div><p class="eyebrow">WORKS</p><h2 id="works-title">制作実績<span class="accent">.</span></h2></div><p>サイトごとの実績と、バナー・自主制作をご紹介します。</p></div>
-    <div class="project-grid">
-  <article class="project-card">
+</div>
+<main id="main">
+  <section class="home-about" id="about" aria-labelledby="home-about-title">
+    <div class="wrap">
+      <div class="home-section-heading"><h2 id="home-about-title">ABOUT</h2><p>自分について・担当できること</p></div>
+      <div class="intro-columns">
+        <div class="home-profile">
+          <!-- PROFILE PHOTO: この枠をプロフィール写真の img に差し替えできます。 -->
+          <div class="profile-image" role="img" aria-label="プロフィール写真は掲載準備中"><span aria-hidden="true">MG</span><small>写真掲載予定</small></div>
+          <h3>後藤 麻紀<span class="accent">.</span></h3><p class="profile-role">Maki Goto / Web・ECデザイナー</p>
+          <div class="home-biography"><p class="statement">制作と日々の更新、<br>両方の視点を大切にしています。</p><p>広告代理店、人材紹介サービスのWeb運営を経て、2021年4月から洋菓子店のECサイト制作に携わっています。</p><p>商品画像のレタッチやページ制作、コピー、メルマガに加え、サイト改修にも取り組んでいます。依頼の意図を確認し、必要な情報を整理して形にすることを大切にしています。</p>
+<details class="career-disclosure"><summary>これまでの経歴を見る</summary><div class="mini-career" id="career"><p><strong>広告代理店（2005年入社）</strong><br>広告進行管理を経て制作部へ。バナー、LP、自社サイト更新、コンテンツ企画を担当。</p><p><strong>人材紹介サービス</strong><br>自社サイトの運営・更新、イベント用印刷物の制作。</p><p><strong>洋菓子店ECサイト（2021年4月〜現在）</strong><br>パート勤務。商品ページ、画像、メルマガ、サイト改修を担当。</p></div></details>
+<a class="case-link" href="MakiGoto_Portfolio_old.pdf" target="_blank" rel="noopener noreferrer">過去の制作実績（PDF・別タブ） ↗</a></div>
+          <p class="profile-note">依頼の意図を確認し、見る人・使う人の分かりやすさと、<br class="desktop-break">運用する人の使いやすさを考えて制作します。</p>
+          <p class="profile-experience">洋菓子店ECサイトでの制作業務：2021年4月〜現在</p>
+        </div>
+        <section class="home-skills" id="skills" aria-labelledby="home-skills-title">
+          <p class="eyebrow">SKILLS</p><h3 id="home-skills-title">担当できること</h3>
+          <div class="home-skill-list">
+<div><span>CREATIVE</span><h3>画像・バナー・LP制作</h3><p>商品画像のレタッチ、商品説明画像、販促バナー、特集LP、一部コピーの制作。</p><p class="skill-tools">Photoshop / Illustrator</p></div>
+<div><span>IMPLEMENTATION</span><h3>HTML/CSS実装</h3><p>静的ページの制作、レスポンシブ対応、既存ページの修正。タグの持つ意味とシンプルな構造を意識しています。</p><p class="skill-tools">HTML / CSS / Visual Studio Code</p></div>
+<div><span>OPERATION</span><h3>ECサイトの改修・更新</h3><p>ワイヤーフレームの作成、ショップサーブへの組み込み、商品ページ・メルマガの制作、WordPressでの更新。</p><p class="skill-tools">ショップサーブ / WordPress</p></div></div>
+        </section>
+      </div>
+    </div>
+  </section>
+  <section class="home-works" id="works" aria-labelledby="home-works-title">
+    <div class="wrap">
+      <div class="home-section-heading"><h2 id="home-works-title">WORKS</h2><p>制作実績</p></div>
+      <section class="home-work-group" aria-labelledby="website-title">
+        <h3 class="home-group-title" id="website-title">Website<span>Webサイト</span></h3>
+        <div class="home-web-grid"><article class="project-card">
     <a class="project-visual" href="works/sweets-ec.html" aria-label="洋菓子のECサイトを見る"><img src="images_gallery/rw_00_1.jpg" alt="洋菓子のECサイトの制作画面" width="1514" height="1514" loading="lazy"></a>
     <div class="project-copy"><p class="project-status">実務実績</p><h3><a href="works/sweets-ec.html">洋菓子のECサイト</a></h3><p>サイト改修、特集LP、商品画像の制作をまとめています。</p><a class="project-link" href="works/sweets-ec.html">作品を見る</a></div>
-  </article>
-  <article class="project-card">
+  </article><article class="project-card">
     <a class="project-visual" href="works/hr.html" aria-label="転職サイトを見る"><div class="project-placeholder" aria-hidden="true"><span>RECRUITMENT WEBSITE</span><strong>転職サイト</strong><span>掲載準備中</span></div></a>
     <div class="project-copy"><p class="project-status">掲載準備中</p><h3><a href="works/hr.html">転職サイト</a></h3><p>制作画面や担当範囲を、今後追加予定です。</p><a class="project-link" href="works/hr.html">掲載予定を見る</a></div>
-  </article>
-  <article class="project-card">
+  </article><article class="project-card">
     <a class="project-visual" href="works/point-site.html" aria-label="ポイントサイトを見る"><div class="project-placeholder" aria-hidden="true"><span>POINT WEBSITE</span><strong>ポイントサイト</strong><span>掲載準備中</span></div></a>
     <div class="project-copy"><p class="project-status">掲載準備中</p><h3><a href="works/point-site.html">ポイントサイト</a></h3><p>制作画面や担当範囲を、今後追加予定です。</p><a class="project-link" href="works/point-site.html">掲載予定を見る</a></div>
-  </article>
-  <article class="project-card">
-    <a class="project-visual" href="works/banner.html" aria-label="バナーギャラリーを見る"><img src="images_gallery/bana_keirou2025.jpg" alt="バナーギャラリーの制作画面" width="867" height="468" loading="lazy"></a>
-    <div class="project-copy"><p class="project-status">実務実績</p><h3><a href="works/banner.html">バナーギャラリー</a></h3><p>季節やキャンペーンに合わせたバナー制作。</p><a class="project-link" href="works/banner.html">作品を見る</a></div>
-  </article>
-  <article class="project-card">
-    <a class="project-visual" href="works/beginner.html" aria-label="練習中を見る"><div class="project-placeholder" aria-hidden="true"><span>LEARNING / PERSONAL WORK</span><strong>練習中</strong><span>掲載準備中</span></div></a>
-    <div class="project-copy"><p class="project-status">学習・自主制作</p><h3><a href="works/beginner.html">練習中</a></h3><p>Figmaやイラストなど、学習・自主制作の記録を掲載予定です。</p><a class="project-link" href="works/beginner.html">掲載予定を見る</a></div>
-  </article>
+  </article></div>
+      </section>
+      <section class="home-work-group" aria-labelledby="banner-title">
+        <h3 class="home-group-title" id="banner-title">Banner<span>バナーギャラリー</span></h3>
+        <p class="home-group-description">季節やキャンペーンに合わせたバナー制作。</p>
+        <div class="home-banner-grid"><a class="banner-preview" href="works/banner-keirou2025.html" aria-label="バナー作品の詳細を見る"><img src="images_gallery/bana_keirou2025.jpg" alt="敬老の日の制作バナー" width="867" height="468" loading="lazy"></a><a class="banner-preview" href="works/banner-top_printemps_867x468.html" aria-label="バナー作品の詳細を見る"><img src="images_gallery/bana_top_printemps_867x468.jpg" alt="春のキャンペーンの制作バナー" width="867" height="468" loading="lazy"></a><a class="banner-preview" href="works/banner-curry-20off.html" aria-label="バナー作品の詳細を見る"><img src="images_gallery/bana_curry-20off.jpg" alt="キャンペーンの制作バナー" width="867" height="468" loading="lazy"></a><a class="banner-preview" href="works/banner-Iledespins_2024.html" aria-label="バナー作品の詳細を見る"><img src="images_gallery/bana_Iledespins_2024.jpg" alt="季節のバナーの制作バナー" width="867" height="468" loading="lazy"></a><a class="banner-preview" href="works/banner-pain2.html" aria-label="バナー作品の詳細を見る"><img src="images_gallery/bana_pain2.jpg" alt="パンのバナーの制作バナー" width="867" height="468" loading="lazy"></a><a class="banner-preview" href="works/banner-14111_867x468.html" aria-label="バナー作品の詳細を見る"><img src="images_gallery/bana_14111_867x468.jpg" alt="洋菓子のバナーの制作バナー" width="867" height="468" loading="lazy"></a></div>
+        <div class="home-link-row"><a class="home-button" href="works/banner.html">バナーギャラリーを見る</a></div>
+      </section>
+      <section class="home-work-group home-learning" aria-labelledby="learning-title">
+        <h3 class="home-group-title" id="learning-title">Learning<span>練習中・自主制作</span></h3>
+        <div class="learning-preview"><div class="learning-preview-label" aria-hidden="true">FIGMA<br>ILLUSTRATION</div><div><p class="project-status">学習・自主制作／掲載準備中</p><p>Figmaやイラストなど、学習・自主制作の記録を掲載予定です。</p><a class="project-link" href="works/beginner.html">掲載予定を見る</a></div></div>
+      </section>
+      <div class="home-link-row all-works-link"><a class="home-button" href="works/index.html">制作実績をすべて見る</a></div>
     </div>
-    <a class="section-button" href="works/index.html">制作実績をすべて見る</a>
-  </div>
-</section>
-<section class="section skills-section" id="skills" aria-labelledby="skills-title"><div class="wrap">
-<div class="section-head"><div><span class="eyebrow">SKILLS</span><h2 id="skills-title">担当できること<span class="accent">.</span></h2></div></div>
-<div class="skills-grid">
-<div><span>01 / CREATIVE</span><h3>画像・バナー・LP制作</h3><p>商品画像のレタッチ、商品説明画像、販促バナー、特集LP、一部コピーの制作。</p><p class="skill-tools">Photoshop / Illustrator</p></div>
-<div><span>02 / IMPLEMENTATION</span><h3>HTML/CSS実装</h3><p>静的ページの制作、レスポンシブ対応、既存ページの修正。タグの持つ意味とシンプルな構造を意識しています。</p><p class="skill-tools">HTML / CSS / Visual Studio Code</p></div>
-<div><span>03 / OPERATION</span><h3>ECサイトの改修・更新</h3><p>ワイヤーフレームの作成、ショップサーブへの組み込み、商品ページ・メルマガの制作、WordPressでの更新。</p><p class="skill-tools">ショップサーブ / WordPress</p></div>
-</div></div></section>
-<section class="section about-section" id="about" aria-labelledby="about-title"><div class="wrap about-layout">
-<div><span class="eyebrow">ABOUT</span><h2 id="about-title">後藤 麻紀<span class="accent">.</span></h2><p class="name-en">Maki Goto / Web・ECデザイナー</p></div>
-<div class="about-body"><p class="statement">制作と日々の更新、<br>両方の視点を大切にしています。</p><p>広告代理店、人材紹介サービスのWeb運営を経て、2021年4月から洋菓子店のECサイト制作に携わっています。</p><p>商品画像のレタッチやページ制作、コピー、メルマガに加え、サイト改修にも取り組んでいます。依頼の意図を確認し、必要な情報を整理して形にすることを大切にしています。</p>
-<div class="mini-career" id="career"><p><strong>広告代理店（2005年入社）</strong><br>広告進行管理を経て制作部へ。バナー、LP、自社サイト更新、コンテンツ企画を担当。</p><p><strong>人材紹介サービス</strong><br>自社サイトの運営・更新、イベント用印刷物の制作。</p><p><strong>洋菓子店ECサイト（2021年4月〜現在）</strong><br>パート勤務。商品ページ、画像、メルマガ、サイト改修を担当。</p></div>
-<a class="case-link" href="MakiGoto_Portfolio_old.pdf" target="_blank" rel="noopener noreferrer">過去の制作実績（PDF・別タブ） ↗</a>
-</div></div></section>
-
-</main><footer class="footer"><div class="wrap"><a href="index.html">MAKI GOTO<span>.</span></a><small>© 2026 Maki Goto</small></div></footer>
+  </section>
+</main>
+<footer class="footer home-footer"><div class="wrap"><a href="#top">MAKI GOTO<span>.</span></a><small>© 2026 Maki Goto</small></div></footer>
 </body>
 </html>

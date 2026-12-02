@@ -1,0 +1,111 @@
+/* TOP-only layout based on the supplied wireframe. Category pages keep their own layout. */
+.home-page { background: var(--paper); }
+.home-masthead { padding: 3.5rem 0; min-height: 21rem; display: grid; place-items: center; position: relative; background: #e9e4dc; overflow: hidden; }
+.home-masthead::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #e9e4dc 12%, #e9e4dcee 42%, #e9e4dc88 74%, #e9e4dc44), url('../images_gallery/70001A_01.jpg') right 50% / auto 145% no-repeat; }
+.masthead-copy { position: relative; text-align: center; }
+.masthead-name { font: 600 1.25rem/1.6 var(--font); letter-spacing: .14em; margin-bottom: 1.1rem; }
+.masthead-name span { font-weight: 400; margin-left: .6rem; }
+.home-masthead h1 { font-size: clamp(2rem,3.6vw,3rem); font-weight: 500; line-height: 1.6; letter-spacing: .01em; margin-bottom: 1rem; }
+.home-masthead h1 br { display: none; }
+.home-masthead h1 em { font-style: normal; color: var(--accent); }
+.masthead-lead { font-size: 1rem; line-height: 1.9; margin: 0; }
+.home-navigation { height: 3.5rem; background: var(--ink); border: 0; }
+.home-navigation .header-inner { justify-content: center; }
+.home-navigation .brand { display: none; }
+.home-navigation nav { width: min(44rem,100%); justify-content: space-around; gap: 0; }
+.home-navigation nav a { color: white; font: 500 .95rem/1.5 var(--font); letter-spacing: .07em; padding: 1rem 1.5rem; }
+.home-navigation nav a:hover { color: #edd4bf; text-decoration: underline; }
+.home-navigation a:focus-visible, .home-footer a:focus-visible { outline-color: #edd4bf; }
+.home-page .wrap { width: min(1120px,calc(100% - 80px)); }
+.home-about { padding: 3.75rem 0 4rem; background: #f0eeea; }
+.home-section-heading { text-align: center; margin-bottom: 2.5rem; }
+.home-section-heading h2 { font: 600 1.85rem/1.4 var(--font); letter-spacing: .08em; margin: 0 0 .5rem; }
+.home-section-heading > p { font-size: .9rem; color: var(--muted); margin: 0; }
+.intro-columns { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 4.5rem; align-items: start; }
+.home-profile { text-align: center; }
+.profile-image { width: 7rem; height: 7rem; margin: 0 auto 1rem; border-radius: 50%; background: #ded8ce; display: flex; justify-content: center; align-items: center; flex-direction: column; color: #65584c; }
+.profile-image > span { font: 500 2rem/1.2 var(--font); }
+.profile-image > small { font-size: .75rem; margin-top: .35rem; }
+.home-profile > h3 { font-size: 1.4rem; font-weight: 500; margin-bottom: .25rem; }
+.profile-role { font-size: .875rem; color: var(--muted); margin-bottom: 1.5rem; }
+.home-biography { font-size: 1rem; text-align: left; color: var(--muted); }
+.home-biography .statement { font-size: 1.15rem; color: var(--ink); line-height: 1.8; margin-bottom: 1rem; }
+.home-biography p { margin-bottom: 1rem; }
+.home-biography .mini-career { margin-top: 1rem; padding-top: 1rem; font-size: .9rem; }
+.career-disclosure { margin-block: 1rem; }
+.career-disclosure summary { cursor: pointer; color: var(--accent); padding: .5rem 0; font-size: .95rem; text-decoration: underline; text-underline-offset: .3em; }
+.home-biography .case-link { font-size: .9rem; }
+.profile-note { font-size: 1rem; color: var(--muted); text-align: left; margin: 1.25rem 0 1rem; }
+.profile-note br { display: none; }
+.profile-experience { font-size: .875rem; color: var(--muted); text-align: left; margin-bottom: 0; }
+.home-skills { padding: 2rem; background: var(--paper); border: 1px solid var(--line); scroll-margin-top: 5rem; }
+.home-skills > .eyebrow { font-size: .875rem; margin-bottom: .3rem; }
+.home-skills > h3 { font-size: 1.5rem; font-weight: 500; margin-bottom: 1.75rem; }
+.home-skill-list > div { border-top: 1px solid var(--line); padding: 1.4rem 0 0; margin-top: 1.4rem; }
+.home-skill-list > div:first-child { margin-top: 0; }
+.home-skill-list span { font: 500 .875rem/1.5 var(--font); letter-spacing: .06em; color: var(--accent); }
+.home-skill-list h3 { font-size: 1.15rem; font-weight: 500; line-height: 1.7; margin: .6rem 0; }
+.home-skill-list p { font-size: 1rem; line-height: 1.9; color: var(--muted); margin-bottom: .7rem; }
+.home-skill-list .skill-tools { color: var(--accent); font-size: .875rem; }
+.home-works { padding: 3.75rem 0 4.5rem; }
+.home-work-group { margin-top: 3rem; }
+.home-group-title { text-align: center; font: 500 1.3rem/1.7 var(--font); margin-bottom: 1.5rem; }
+.home-group-title > span { display: block; font: 400 .875rem/1.8 'Noto Sans JP',sans-serif; color: var(--muted); margin-top: .15rem; }
+.home-web-grid, .home-banner-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2rem 1.5rem; }
+.home-web-grid .project-visual { aspect-ratio: 1.45; padding: 1rem; }
+.home-web-grid .project-placeholder { padding: 1rem; gap: .5rem; }
+.home-web-grid .project-placeholder > span:first-child { font-size: .75rem; }
+.home-web-grid .project-placeholder strong { font-size: 1.3rem; }
+.home-web-grid .project-copy h3 { font-size: 1.2rem; }
+.home-web-grid .project-copy > p { font-size: .95rem; }
+.home-web-grid .project-copy .project-status { font-size: .875rem; }
+.home-group-description { text-align: center; font-size: 1rem; color: var(--muted); margin: -.5rem 0 1.5rem; }
+.banner-preview { padding: 1rem; display: grid; place-items: center; aspect-ratio: 1.55; background: var(--project-surface); }
+.banner-preview img { width: 100%; height: 100%; object-fit: contain; min-height: 0; }
+.banner-preview:hover { background: #e4ddd2; }
+.home-link-row { text-align: center; margin-top: 1.75rem; }
+.home-button { display: inline-block; min-width: 15rem; padding: .85rem 1.7rem; border-radius: 2rem; font-size: .95rem; color: white; background: var(--ink); }
+.home-button:hover { background: var(--accent); }
+.home-learning { padding-top: 2.5rem; border-top: 1px solid var(--line); }
+.learning-preview { display: grid; grid-template-columns: 12rem minmax(0,1fr); gap: 2rem; align-items: center; max-width: 46rem; margin-inline: auto; }
+.learning-preview-label { padding: 2rem 1.5rem; text-align: center; background: var(--cream); color: var(--accent); font: 500 .95rem/2 var(--font); }
+.learning-preview p { font-size: 1rem; color: var(--muted); margin-bottom: .5rem; }
+.learning-preview .project-status { color: var(--accent); font-size: .875rem; }
+.all-works-link { margin-top: 3rem; }
+.home-footer { background: var(--ink); color: white; padding: 1.5rem 0; border: 0; }
+.home-footer small { color: #e4dacf; font-size: .8rem; }
+.home-footer a span { color: #d5b79d; }
+@media (max-width: 900px) {
+  .intro-columns { gap: 2rem; }
+  .home-skills { padding: 1.5rem; }
+  .home-web-grid, .home-banner-grid { gap: 1.5rem 1rem; }
+}
+@media (max-width: 680px) {
+  .home-page .wrap { width: calc(100% - 40px); }
+  .home-masthead { min-height: 18rem; padding: 2.5rem 0; }
+  .home-masthead::before { background: linear-gradient(#e9e4dcee,#e9e4dcdd), url('../images_gallery/70001A_01.jpg') center / cover no-repeat; }
+  .masthead-name { font-size: 1rem; letter-spacing: .08em; }
+  .masthead-name span { display: block; margin: .25rem 0 0; font-size: .875rem; }
+  .home-masthead h1 { font-size: 1.85rem; line-height: 1.7; }
+  .home-masthead h1 br { display: block; }
+  .masthead-lead { font-size: .95rem; }
+  .masthead-lead br { display: none; }
+  .home-navigation { height: 3.5rem; }
+  .home-navigation .header-inner { justify-content: space-between; }
+  .home-navigation .brand { display: block; color: white; font-size: 1rem; }
+  .home-navigation .brand span { color: #d5b79d; }
+  .home-navigation .menu-toggle span { background: white; }
+  .home-navigation nav { width: 100%; top: 3.5rem; background: var(--ink); padding: .75rem 1.25rem; }
+  .home-navigation nav a { font-size: 1rem; padding: .8rem 1rem; }
+  .home-about, .home-works { padding-block: 2.75rem; }
+  .home-section-heading { margin-bottom: 2rem; }
+  .intro-columns { grid-template-columns: minmax(0,1fr); gap: 2rem; }
+  .home-web-grid, .home-banner-grid { grid-template-columns: minmax(0,1fr); gap: 2rem; }
+  .home-web-grid .project-visual { aspect-ratio: 1.5; }
+  .home-web-grid .project-placeholder > span:first-child { font-size: .875rem; }
+  .banner-preview { aspect-ratio: 1.85; }
+  .learning-preview { grid-template-columns: minmax(0,1fr); gap: 1rem; }
+  .learning-preview-label { padding: 1.25rem; }
+  .home-button { min-width: 0; max-width: 100%; }
+  .home-footer .wrap { gap: 1rem; }
+}
