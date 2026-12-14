@@ -97,3 +97,38 @@ nav a[aria-current='page'] { text-decoration: underline; text-underline-offset: 
   .project-visual img { transition: none; }
   .project-visual:hover img { transform: none; }
 }
+
+/* Works pages use the TOP palette and content width. */
+.works-page { background: var(--paper); color: var(--ink); font-size: 1rem; }
+.works-page .wrap, .works-page .header-inner {
+  width: min(1120px, calc(100% - 80px));
+}
+.works-page .site-header {
+  width: 100%; max-width: none; height: 3.5rem; margin: 0;
+  background: var(--ink); color: white; border: 0; position: sticky;
+}
+.works-page .brand, .works-page #primary-nav a { color: white; }
+.works-page .brand span { color: #d5b79d; }
+.works-page #primary-nav { gap: 2rem; }
+.works-page #primary-nav a { font-size: .95rem; }
+.works-page #primary-nav a:hover { color: #edd4bf; text-decoration: underline; }
+.works-page .menu-toggle span { background: white; }
+.works-page .footer {
+  width: 100%; max-width: none; margin: 0; background: var(--ink);
+  color: white; padding: 1.5rem 0; border: 0;
+}
+.works-page .footer .wrap { width: min(1120px, calc(100% - 80px)); }
+.works-page .footer small { color: #e4dacf; font-size: .8rem; }
+.works-page .footer a span { color: #d5b79d; }
+.works-page .section-button {
+  border-radius: 2rem; background: var(--ink); color: white; border: 0;
+  padding: .85rem 1.7rem; font-size: .95rem;
+}
+.works-page .section-button:hover { background: var(--accent); }
+@media (max-width: 680px) {
+  .works-page .wrap, .works-page .header-inner,
+  .works-page .footer .wrap { width: calc(100% - 40px); }
+  .works-page #primary-nav { top: 3.5rem; background: var(--ink); padding: .75rem 1.25rem; gap: .25rem; }
+  .works-page #primary-nav a { font-size: 1rem; padding: .8rem 1rem; }
+  .works-page .footer .wrap { gap: 1rem; flex-wrap: wrap; }
+}
